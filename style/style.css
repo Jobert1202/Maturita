@@ -1,0 +1,509 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+header {
+  width: 100%;
+  height: 100px;
+  box-shadow: rgba(0,0,0,0.1) 0px 4px 12px;
+  position: relative;
+  background-color: none;
+}
+header .wrapper {
+  /*max-width: 1300px;*/
+  margin: auto;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  justify-content: space-between;
+  padding: 0 10px;
+  background: #fff;
+  z-index: 10;
+  position: relative;
+}
+header .wrapper-logo {
+  width: 50px;
+  height: 50px;
+}
+header .wrapper-logo img {
+  width: 100%;
+  height: 100%;
+}
+header .wrapper-hamburger {
+  width: 50px;
+  height: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  margin-right: 20px;
+  transition: transform ease 1s;
+}
+header .wrapper-hamburger span {
+  transition: transform ease 1s;
+  transition: ease 1s;
+  border: 2px solid #000;
+}
+@media only screen and (min-width: 768px) {
+  header .wrapper-hamburger {
+    display: none;
+  }
+}
+header .wrapper .is-active {
+  transform: rotate(360deg);
+}
+header .wrapper .is-active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 13px);
+}
+header .wrapper .is-active span:nth-child(2) {
+  opacity: 0;
+}
+header .wrapper .is-active span:nth-child(3) {
+  transform: rotate(-45deg) translate(4px, -13px);
+}
+header nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) translateY(-350px);
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 0;
+  box-shadow: rgba(0,0,0,0.1) 0px 4px 12px;
+  transition: transform ease 1s;
+}
+header nav a {
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  transition: ease 0.3s;
+}
+@media only screen and (min-width: 768px) {
+  header nav {
+    z-index: 10;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding-right: 60px;
+    transform: translate(-50%, -150%);
+    max-width: 1300px;
+    background: none;
+    box-shadow: none;
+  }
+  header nav a:hover {
+    color: #f00;
+  }
+}
+header .is-open {
+  transform: translateX(-50%) translateY(0px);
+}
+
+/*-------------------------------------------------------*/
+
+/* Reset main, aby hero začínalo hned nahoře */
+main {
+    padding-top: 0;
+}
+
+section .hero{
+        background: url("img/zednicke_prace_1.jpg");
+}
+
+section .wrapper {
+    max-width: 1400px;
+    /* Také zde min-height, aby se wrapper natáhl s rodičem */
+    margin: 0 auto;
+    
+    /* Menší padding po stranách, aby byl text víc vlevo */
+    padding: 0 20px;
+    padding-top: 80px; /* Základní odskok pro desktop */
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; /* Zarovnání doleva */
+    gap: 24px;
+}
+
+/* --- Hlavní texty --- */
+section .wrapper h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 3rem;
+    line-height: 1.1;
+    max-width: 800px;
+    margin: 0; /* Reset marginu */
+}
+
+section .wrapper p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.25rem;
+    line-height: 1.6;
+    max-width: 600px;
+    margin-bottom: 10px;
+}
+
+.wrapper-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap; /* Aby se tlačítka zalomila na malých displejích */
+}
+
+/* --- 2. Oddělovací čára --- */
+.hero-divider {
+    width: 100%;
+    max-width: 700px;
+    height: 1px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* --- 3. Statistiky dole --- */
+.hero-stats {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap; /* Aby se čísla zalomila, kdyby bylo úzko */
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.stat-item strong {
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.stat-item span {
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- RESPONSIVITA (MOBILY) --- */
+@media (max-width: 768px) {
+    section .wrapper h1 { 
+        font-size: 2.8rem; 
+    }
+    
+    section .wrapper {
+        /* DŮLEŽITÉ: Větší odsazení shora, aby to nelezlo pod header */
+        padding-top: 140px; 
+        
+        /* Změna zarovnání: na mobilech nechceme center, 
+           protože když je obsah dlouhý, horní část by vyjela pryč z obrazovky.
+           Flex-start zajistí, že to začne nahoře a pojede dolů. */
+        justify-content: flex-start; 
+        
+        padding-bottom: 60px; /* Místo dole před footerem */
+    }
+
+}
+
+
+
+/* --- ZÁKLAD --- */
+/*
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+    margin: 0;
+    color: #333;
+}
+*/
+
+/* --- KONTEJNER FORMULÁŘE --- */
+.form-container, .reviews-section {
+    background-color: white;
+    max-width: 800px; /* Zvětšil jsem max-šířku, ať je víc místa */
+    margin: 0 auto 30px auto; 
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* --- FORMULÁŘOVÉ PRVKY (Flexbox) --- */
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.side-by-side {
+    display: flex;
+    gap: 20px;
+}
+
+input[type="text"], input[type="email"], textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.rating-stars {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* --- TLAČÍTKA --- */
+.button-group {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end; /* Zarovná tlačítka doprava */
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-primary { background-color: #007bff; color: white; }
+.btn-primary:hover { background-color: #0056b3; }
+
+.btn-secondary { background-color: #e4e6eb; color: #333; }
+.btn-secondary:hover { background-color: #d8dadf; }
+
+
+/* --- UI/UX HLÁŠKY (Alerts) --- */
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.alert-success { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.alert-error { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+
+/* =========================================
+   === CSS GRID PRO VÝPIS RECENZÍ === 
+   ========================================= */
+.reviews-grid {
+    display: grid;
+    /* TOTO JE KOUZLO: Automaticky to dělá sloupce o minimální šířce 300px.
+       Když se na obrazovku nevejdou dva vedle sebe (mobil), skočí pod sebe! */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px; /* Mezera mezi recenzemi */
+}
+
+/* Kartička jedné recenze */
+.review-card {
+    background-color: #f8f9fa;
+    border: 1px solid #e1e4e8;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.review-card h3 { margin-top: 0; margin-bottom: 10px; color: #0056b3; }
+.review-card .stars { font-weight: bold; margin-bottom: 10px; color: #f39c12; }
+.review-card small { color: #666; display: block; margin-top: 15px; }
+
+
+/* --- RESPONZIVITA (Mobily) --- */
+@media (max-width: 600px) {
+    .side-by-side {
+        flex-direction: column; /* Na mobilu dá jméno a email pod sebe */
+        gap: 0;
+    }
+    .button-group {
+        flex-direction: column; /* Tlačítka na mobilu pod sebe */
+    }
+    button {
+        width: 100%; /* Tlačítka přes celý displej */
+    }
+}
+
+/* =========================================
+   CAROUSEL SLIDER A OVERLAY (JS efekty)
+   ========================================= */
+
+.our-work h2{
+    display: flex;
+    justify-content: center;
+}   
+
+.carousel-container { 
+    position: relative; 
+    max-width: 600px; 
+    margin: 0 auto; 
+    overflow: hidden; 
+    border-radius: 8px; 
+}
+
+.carousel-slide { 
+    display: none; 
+    position: relative; 
+}
+
+.carousel-slide.active { 
+    display: block; 
+}
+
+.carousel-slide img { 
+    width: 100%; 
+    height: auto; 
+    display: block; 
+}
+
+.overlay { 
+    display: none; 
+    position: absolute; 
+    bottom: 0; 
+    left: 0; 
+    right: 0; 
+    background-color: rgba(0, 0, 0, 0.7); 
+    color: white; 
+    padding: 15px; 
+    text-align: center; 
+}
+
+.carousel-btn { 
+    position: absolute; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    background-color: rgba(0,0,0,0.5); 
+    color: white; 
+    border: none; 
+    padding: 10px; 
+    cursor: pointer; 
+    font-size: 20px; 
+}
+
+.prev { 
+    left: 10px; 
+}
+
+.next { 
+    right: 10px; 
+}
+
+/* =========================================
+   MOBILY (Responzivita)
+   ========================================= */
+@media (max-width: 600px) {
+    .side-by-side { 
+        flex-direction: column; 
+        gap: 0; 
+    }
+}
+
+
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 50px;
+    border-top: 4px solid #d82e2e; /* Červený proužek nahoře */
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Podtržítko pod nadpisy */
+.footer-section h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background-color: #d82e2e;
+}
+
+.footer-section p {
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.footer-section.links ul {
+    list-style: none;
+}
+
+.footer-section.links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section.links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section.links a:hover {
+    color: white;
+    padding-left: 5px; /* Malý posun při hoveru */
+}
+
+.socials {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.socials a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #555;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.socials a:hover {
+    background-color: #d82e2e;
+    border-color: #d82e2e;
+}
+
+.footer-bottom {
+    background-color: #111;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Responsivita pro footer */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
