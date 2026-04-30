@@ -87,7 +87,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 </p>
 
                 <div class="wrapper-buttons">
-                    <a href="#" class="button">Koupit hru</a>
+                    <a href="#" class="button">Podívejte se na projekty</a>
                     <a href="#" class="button ghost">Více info</a>
                 </div>
 
@@ -95,27 +95,41 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             </div>
         </section>
         <section class="services">
-
-        </section>
-        <section id="skills">
-            <h2>Co ovládám</h2>
-            <div class="grid">
-                <div class="card">
-                    <h3>Sítě (Cisco)</h3>
-                    <p>Konfigurace switchů a routerů, VLAN, DHCP, IPv4/IPv6 subnettování.</p>
+            <div class="row">
+                <div class="column">
+                    <div class="card">
+                        <img src="img/karta_1.jpg" alt="Avatar" style="width:100%">
+                        <div class="container">
+                            <h4><b>#####</b></h4>
+                            <p>*****</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>OS</h3>
-                    <p>Windows Server, Linux (základy CLI), MACOS.</p>
+                <div class="column">
+                    <div class="card">
+                        <img src="img/karta_2.webp" alt="Avatar" style="width:100%">
+                        <div class="container">
+                            <h4><b>#####</b></h4>
+                            <p>*****</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>Ostatní</h3>
-                    <p>Hardware, Aplikovaný software, Programování.</p>
+                <div class="column">
+                    <div class="card">
+                        <img src="img/karta_3.jpg" alt="Avatar" style="width:100%">
+                        <div class="container">
+                            <h4><b>#####</b></h4>
+                            <p>*****</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
+        <section id="skills">
+
+        </section>
         <section class="our-work">
-                        <h2>Ukázka naší práce</h2>
+            <h2>Ukázka naší práce</h2>
             <div class="carousel-container">
                 <div class="carousel-slide active">
                     <img src="img/Zednicke_prace_1.jpg" alt="Obrázek 1">
@@ -139,7 +153,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
             <?php
             if (isset($_GET['status'])) {
-                if ($_GET['status'] == 'uspech') echo "<div class='alert alert-success'>Recenze uložena! E-mail byl odeslán.</div>";
+                if ($_GET['status'] == 'uspech') echo "<div class='alert alert-success'>Recenze uložena!</div>";
                 elseif ($_GET['status'] == 'chyba') echo "<div class='alert alert-error'>Vyplňte všechna povinná pole!</div>";
             }
             ?>
@@ -157,12 +171,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     </div>
                 </div>
                 <div class="form-group">
-                    <label for="game">Název hry *</label>
+                    <label for="game">Problém *</label>
                     <input type="text" id="game" name="game">
                 </div>
 
                 <div class="form-group">
-                    <label for="zprava">Zpráva</label>
+                    <label for="zprava">Popis</label>
                     <textarea id="zprava" name="zprava" rows="4"></textarea>
                 </div>
 
@@ -220,16 +234,16 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <h2>Kontakt</h2>
                 <p>Email: novak@seznam.cz</p>
                 <p>Tel: +420 123 456 789</p>
-                <p>Adresa: </p>
+                <p>Adresa: Vejprnická 663/56, 318 00 Plzeň 3 - Skvrňany, Česko</p>
 
             </div>
 
             <div class="footer-section about">
                 <h2>Sociální sítě</h2>
                 <div class="socials">
-                    <a href="#">FB</a>
-                    <a href="#">IG</a>
-                    <a href="#">YT</a>
+                    <a href="https://www.facebook.com/">FB</a>
+                    <a href="https://www.instagram.com/">IG</a>
+                    <a href="https://www.youtube.com/">YT</a>
                 </div>
             </div>
         </div>
